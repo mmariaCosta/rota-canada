@@ -1105,7 +1105,7 @@ const phaseDefinitions = [
       pt: "Consolidação profissional, especialização formal (college) e preparação para a cidadania canadense em 2036.",
       en: "Professional consolidation, formal specialization (college) and preparation for Canadian citizenship in 2036.",
     },
-    years: [
+    yearBlocks: [
       {
         year: 2034,
         theme: TH("Consolidação profissional e escolha de especialização", "Professional consolidation and specialization choice"),
@@ -1210,7 +1210,7 @@ function createMonthsFromQuarterly(phase) {
 
 function createMonthsFromAnnual(phase) {
   const months = [];
-  phase.years.forEach((yearData) => {
+  phase.yearBlocks.forEach((yearData) => {
     for (let monthIndex = 0; monthIndex < 12; monthIndex += 1) {
       const isSemester1 = monthIndex < 6;
       const semester = isSemester1 ? yearData.semester1 : yearData.semester2;
