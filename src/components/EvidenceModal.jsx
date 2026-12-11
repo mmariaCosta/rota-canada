@@ -71,6 +71,20 @@ function EvidenceModal({
           {mission.title[language]}
         </p>
 
+        {mission.linkedLibraryId && (
+          <p
+            className="evidence-linked-resource"
+            style={{ marginBottom: 12, opacity: 0.85 }}
+          >
+            <small>
+              {language === "pt"
+                ? "Recurso vinculado: "
+                : "Linked resource: "}
+              <code>{mission.linkedLibraryId}</code>
+            </small>
+          </p>
+        )}
+
         <form
           className="evidence-form"
           onSubmit={handleSubmit}

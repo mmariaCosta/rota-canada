@@ -665,7 +665,11 @@ function DashboardContent({
             {t.aspiration}
           </span>
 
-          <p>{t.aspirationText}</p>
+          <p>
+            {data.language === "pt"
+              ? "Estar no Canadá em 2033, empregada em cybersecurity, via Express Entry (categoria francófona) e/ou PNP Tech."
+              : "Be in Canada in 2033, employed in cybersecurity, through Express Entry (French category) and/or PNP Tech."}
+          </p>
         </div>
 
         <span className="review-badge">
